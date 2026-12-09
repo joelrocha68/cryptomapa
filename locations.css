@@ -1,0 +1,50 @@
+/* CryptoCheck v5.2 — gestão completa de locais */
+.location-summary-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:11px}
+.location-toolbar{margin-bottom:12px}
+.location-section{margin-top:13px}
+.location-section:first-child{margin-top:0}
+.location-section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 8px}
+.location-section-head h3{margin:0;font-size:13px}
+.location-section-head span{color:var(--muted);font-size:9px}
+.location-manage-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.manage-location{padding:13px;border:1px solid #203750;border-radius:16px;background:linear-gradient(180deg,#0d1a2a,#0a1523)}
+.manage-location.archived{opacity:.66}
+.manage-location-top{display:grid;grid-template-columns:42px 1fr auto;gap:10px;align-items:center}
+.manage-location-icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:#12263a;border:1px solid #29445f;font-size:18px}
+.manage-location h4{margin:0;font-size:13px}
+.manage-location-sub{color:var(--muted);font-size:8px;margin-top:3px}
+.manage-location-value{text-align:right}
+.manage-location-value strong{display:block;font-size:14px}
+.manage-location-value span{display:block;color:var(--muted);font-size:8px;margin-top:2px}
+.manage-location-meta{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0}
+.location-status{display:inline-flex;border:1px solid #354b64;border-radius:999px;padding:4px 7px;font-size:8px;font-weight:900}
+.location-status.ok{color:#7fe3ba;border-color:#28654f}
+.location-status.warn{color:#f5d778;border-color:#6a5727}
+.location-status.bad{color:#ff91a3;border-color:#6b3040}
+.location-status.muted{color:#a8b5c4}
+.location-assets-list{display:grid;gap:5px;margin-top:8px}
+.location-asset-row{display:grid;grid-template-columns:1fr auto;gap:8px;padding:7px 9px;border:1px solid #1c3046;border-radius:10px;background:#091522;font-size:9px}
+.location-asset-row strong{font-size:9px}
+.location-asset-row span{color:var(--muted)}
+.location-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.location-actions .btn{padding:7px 9px;font-size:8px}
+.map-locations-shortcut{margin-bottom:11px}
+.location-modal-note{margin-top:7px;color:var(--muted);font-size:8px}
+.location-new-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.location-new-fields.hidden{display:none}
+body.privacy-mode .manage-location-value strong,body.privacy-mode .location-asset-row span{filter:blur(7px);user-select:none}
+@media(max-width:700px){
+ .location-summary-grid{grid-template-columns:repeat(2,1fr)}
+ .location-manage-list{grid-template-columns:1fr}
+ .location-toolbar{display:grid;grid-template-columns:1fr 125px}
+ .manage-location{padding:11px}
+ .location-actions{display:grid;grid-template-columns:1fr 1fr}
+ .location-actions .btn.primary{grid-column:1/-1}
+}
+@media(max-width:390px){
+ .location-toolbar{grid-template-columns:1fr}
+ .manage-location-top{grid-template-columns:38px 1fr}
+ .manage-location-icon{width:38px;height:38px}
+ .manage-location-value{grid-column:2;text-align:left}
+ .location-new-fields{grid-template-columns:1fr}
+}
