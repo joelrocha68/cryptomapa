@@ -1,4 +1,4 @@
-const CACHE="cryptocheck-v5-map";
+const CACHE="cryptocheck-v5-1-location";
 const SHELL=["/","/index.html","/styles.css","/features.css","/enhancements.css","/map.css","/core.js","/actions.js","/features.js","/enhancements.js","/map.js","/manifest.webmanifest","/icon.svg"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
